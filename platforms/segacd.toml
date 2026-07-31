@@ -1,0 +1,9 @@
+type = "platform"
+
+id = "segacd"
+name = "Sega CD"
+manufacturer = "sega"
+
+aliases = [
+  "Mega CD",
+]

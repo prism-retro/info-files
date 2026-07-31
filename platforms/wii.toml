@@ -1,0 +1,5 @@
+type = "platform"
+
+id = "wii"
+name = "Wii"
+manufacturer = "nintendo"

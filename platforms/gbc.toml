@@ -1,0 +1,9 @@
+type = "platform"
+
+id = "gameboycolor"
+name = "GameBoy Color"
+manufacturer = "nintendo"
+
+aliases = [
+  "GBC",
+]

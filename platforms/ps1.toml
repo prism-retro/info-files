@@ -1,0 +1,11 @@
+type = "platform"
+
+id = "ps1"
+name = "PlayStation"
+manufacturer = "sony"
+
+aliases = [
+  "PS",
+  "PSX",
+  "PS1",
+]

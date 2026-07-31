@@ -1,0 +1,9 @@
+[formatting]
+align_entries = true
+reorder_keys = false
+
+[[rule]]
+include = ["platforms/*.toml"]
+
+[rule.schema]
+path = "schemas/platform.schema.json"

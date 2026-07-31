@@ -1,0 +1,5 @@
+type = "platform"
+
+id = "sega32x"
+name = "Sega 32X"
+manufacturer = "sega"

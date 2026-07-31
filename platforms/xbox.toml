@@ -1,0 +1,5 @@
+type = "platform"
+
+id = "xbox"
+name = "Xbox"
+manufacturer = "microsoft"

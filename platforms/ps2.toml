@@ -1,0 +1,9 @@
+type = "platform"
+
+id = "ps2"
+name = "PlayStation 2"
+manufacturer = "sony"
+
+aliases = [
+  "PS2",
+]

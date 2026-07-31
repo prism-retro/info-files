@@ -1,0 +1,7 @@
+type = "platform"
+
+id = "gamesystem3000"
+name = "Game System 3000"
+manufacturer = "acmecorporation"
+
+aliases = []

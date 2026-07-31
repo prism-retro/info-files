@@ -1,0 +1,5 @@
+type = "platform"
+
+id = "dreamcast"
+name = "Dreamcast"
+manufacturer = "sega"

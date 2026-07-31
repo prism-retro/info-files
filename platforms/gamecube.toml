@@ -1,0 +1,5 @@
+type = "platform"
+
+id = "gamecube"
+name = "GameCube"
+manufacturer = "nintendo"

@@ -1,0 +1,9 @@
+type = "platform"
+
+id = "ps3"
+name = "PlayStation 3"
+manufacturer = "sony"
+
+aliases = [
+  "PS3",
+]

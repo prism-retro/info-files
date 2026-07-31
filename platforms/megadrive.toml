@@ -1,0 +1,9 @@
+type = "platform"
+
+id = "megadrive"
+name = "Mega Drive"
+manufacturer = "sega"
+
+aliases = [
+  "Genesis",
+]

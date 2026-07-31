@@ -1,0 +1,9 @@
+type = "platform"
+
+id = "gameboy"
+name = "GameBoy"
+manufacturer = "nintendo"
+
+aliases = [
+  "GB",
+]

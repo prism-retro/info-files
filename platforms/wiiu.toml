@@ -1,0 +1,5 @@
+type = "platform"
+
+id = "wiiu"
+name = "Wii U"
+manufacturer = "nintendo"

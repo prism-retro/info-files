@@ -1,0 +1,11 @@
+type = "platform"
+
+id = "psvita"
+name = "PlayStation Vita"
+manufacturer = "sony"
+
+aliases = [
+  "Vita",
+  "PS Vita",
+  "PSV",
+]

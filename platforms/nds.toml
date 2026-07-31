@@ -1,0 +1,5 @@
+type = "platform"
+
+id = "nds"
+name = "Nintendo DS"
+manufacturer = "nintendo"

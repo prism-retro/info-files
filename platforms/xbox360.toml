@@ -1,0 +1,5 @@
+type = "platform"
+
+id = "xbox360"
+name = "Xbox 360"
+manufacturer = "microsoft"

@@ -1,0 +1,5 @@
+type = "platform"
+
+id = "mastersystem"
+name = "Master System"
+manufacturer = "sega"

@@ -1,0 +1,9 @@
+type = "platform"
+
+id = "nes"
+name = "Nintendo Entertainment System"
+manufacturer = "nintendo"
+
+aliases = [
+  "NES",
+]

@@ -1,0 +1,5 @@
+type = "platform"
+
+id = "n3ds"
+name = "Nintendo 3DS"
+manufacturer = "nintendo"

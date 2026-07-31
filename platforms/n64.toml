@@ -1,0 +1,5 @@
+type = "platform"
+
+id = "n64"
+name = "Nintendo 64"
+manufacturer = "nintendo"
